@@ -10,79 +10,173 @@
       href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/output.css" />
   </head>
-  <body>
-    <header>
-      <nav>
-        <p id="header-logo">My Gallery</p>
-        <ul>
-          <li><a href="#my-gallery">my albums</a></li>
-          <li><a href="#about-me">about me</a></li>
-          <li><a href="#contact-me">contact me</a></li>
+  <body class="m-0 p-0 font-sans">
+    <header
+      class="bg-dark-bg text-white flex flex-col items-center px-4 py-5 md:p-6"
+    >
+      <nav
+        class="flex flex-col items-center text-center gap-4 w-full mb-8 md:flex-row md:justify-between md:text-left md:w-[90%] md:mb-9 lg:w-4/5 lg:mb-[50px]"
+      >
+        <p id="header-logo" class="m-0 font-bold text-2xl text-primary-text">
+          My Gallery
+        </p>
+        <ul
+          class="flex flex-wrap justify-center gap-4 text-base text-secondary-text list-none p-0 m-0 md:flex-nowrap md:gap-6 md:text-lg"
+        >
+          <li class="cursor-pointer">
+            <a
+              href="#my-gallery"
+              class="text-inherit no-underline cursor-pointer hover:underline"
+              >my albums</a
+            >
+          </li>
+          <li class="cursor-pointer">
+            <a
+              href="#about-me"
+              class="text-inherit no-underline cursor-pointer hover:underline"
+              >about me</a
+            >
+          </li>
+          <li class="cursor-pointer">
+            <a
+              href="#contact-me"
+              class="text-inherit no-underline cursor-pointer hover:underline"
+              >contact me</a
+            >
+          </li>
         </ul>
       </nav>
-      <div class="hero">
-        <div class="left-hero">
-          <h1>Explore the world with expert!</h1>
-          <p>
+      <div
+        class="flex flex-col items-center text-center gap-6 w-full pb-6 md:flex-row md:justify-between md:text-left md:w-[90%] md:pb-12 lg:w-4/5"
+      >
+        <div
+          class="flex flex-col items-center max-w-full md:items-start md:max-w-[50%]"
+        >
+          <h1
+            class="text-[32px] font-black text-primary-text mt-0 mb-0 md:text-[38px] lg:text-[48px] lg:mt-8"
+          >
+            Explore the world with expert!
+          </h1>
+          <p class="text-base text-secondary-text my-4 md:text-lg md:my-[18px]">
             Welcome the my gallery website! The website is my first project
             under the odin project. Even though I am still not good at coding
             but practice makes perfect!
           </p>
-          <button id="sign-up-btn">Sign up</button>
+          <button
+            id="sign-up-btn"
+            class="inline-block text-white bg-primary-btn border-none px-4 py-2 rounded-[0.5em] w-[100px] cursor-pointer transition-[background-color,transform] duration-250 ease-in-out hover:bg-hover-btn hover:scale-105"
+          >
+            Sign up
+          </button>
         </div>
-        <div class="hero-img">
-          <img src="./images/wat-arun.jpg" alt="wat arun" />
+        <div class="w-full max-w-[500px] md:w-[48%] md:max-w-none lg:w-[600px]">
+          <img
+            src="./images/wat-arun.jpg"
+            alt="wat arun"
+            class="w-full object-cover rounded-xl"
+          />
         </div>
       </div>
     </header>
 
-    <section id="my-gallery">
-      <h2>Beautiful places around the world.</h2>
-      <div class="img-gallery">
-        <div class="img-card">
-          <img src="./images/bigben.jpg" alt="Big ben" />
-          <p>Big ben tower of England</p>
+    <section id="my-gallery" class="flex flex-col py-6">
+      <h2
+        class="text-center text-[26px] font-black text-header-text px-4 my-6 md:text-[30px] md:px-6 lg:text-[36px] lg:px-0"
+      >
+        Beautiful places around the world.
+      </h2>
+      <div
+        class="flex flex-col items-center gap-6 px-4 md:flex-row md:flex-wrap md:justify-center md:px-6 lg:gap-10"
+      >
+        <div
+          class="text-center w-full max-w-[320px] md:flex-[0_1_calc(50%-24px)] md:max-w-[300px] lg:flex-none lg:w-auto"
+        >
+          <img
+            src="./images/bigben.jpg"
+            alt="Big ben"
+            class="w-full h-[250px] border-2 border-primary-btn rounded-xl object-cover shadow-card transition duration-250 ease-in hover:opacity-80 hover:-translate-y-[5px] md:h-[260px] lg:w-[300px] lg:h-[300px]"
+          />
+          <p class="my-4">Big ben tower of England</p>
         </div>
-        <div class="img-card">
-          <img src="./images/great-wall.jpg" alt="Great wall" />
-          <p>Great wall of China</p>
+        <div
+          class="text-center w-full max-w-[320px] md:flex-[0_1_calc(50%-24px)] md:max-w-[300px] lg:flex-none lg:w-auto"
+        >
+          <img
+            src="./images/great-wall.jpg"
+            alt="Great wall"
+            class="w-full h-[250px] border-2 border-primary-btn rounded-xl object-cover shadow-card transition duration-250 ease-in hover:opacity-80 hover:-translate-y-[5px] md:h-[260px] lg:w-[300px] lg:h-[300px]"
+          />
+          <p class="my-4">Great wall of China</p>
         </div>
-        <div class="img-card">
-          <img src="./images/osaka-castle.jpg" alt="Osaka castle" />
-          <p>Osaka castle of Japan</p>
+        <div
+          class="text-center w-full max-w-[320px] md:flex-[0_1_calc(50%-24px)] md:max-w-[300px] lg:flex-none lg:w-auto"
+        >
+          <img
+            src="./images/osaka-castle.jpg"
+            alt="Osaka castle"
+            class="w-full h-[250px] border-2 border-primary-btn rounded-xl object-cover shadow-card transition duration-250 ease-in hover:opacity-80 hover:-translate-y-[5px] md:h-[260px] lg:w-[300px] lg:h-[300px]"
+          />
+          <p class="my-4">Osaka castle of Japan</p>
         </div>
-        <div class="img-card">
-          <img src="./images/rome.jpg" alt="Rome colosseum" />
-          <p>Colosseum of Rome</p>
+        <div
+          class="text-center w-full max-w-[320px] md:flex-[0_1_calc(50%-24px)] md:max-w-[300px] lg:flex-none lg:w-auto"
+        >
+          <img
+            src="./images/rome.jpg"
+            alt="Rome colosseum"
+            class="w-full h-[250px] border-2 border-primary-btn rounded-xl object-cover shadow-card transition duration-250 ease-in hover:opacity-80 hover:-translate-y-[5px] md:h-[260px] lg:w-[300px] lg:h-[300px]"
+          />
+          <p class="my-4">Colosseum of Rome</p>
         </div>
       </div>
     </section>
 
-    <section id="about-me" class="quote-section">
-      <blockquote cite="hello">
+    <section
+      id="about-me"
+      class="bg-gray-bg text-header-text font-light text-[20px] px-6 py-10 md:text-[28px] md:px-16 md:py-[60px] lg:text-[36px] lg:px-40 lg:py-20"
+    >
+      <blockquote cite="hello" class="m-0 mb-4 md:my-7 md:mx-10 lg:my-9">
         This is an inspiring quote, or a testimonial from a customer. Maybe it's
         just filling up space, or maybe people will actually read it. Who knows?
         All i know is that it looks nice.
       </blockquote>
-      <p id="author-cite">Mr. John Doe<cite> - A random guy</cite></p>
+      <p
+        id="author-cite"
+        class="text-right mr-0 text-base md:mr-6 md:text-[28px] lg:mr-[100px] lg:text-[36px]"
+      >
+        Mr. John Doe<cite class="font-bold text-left"> - A random guy</cite>
+      </p>
     </section>
 
-    <section id="contact-me" class="signup-section">
-      <div class="signup-banner">
-        <div class="left-banner">
-          <h2>Call to actions! It's time!</h2>
-          <p>
+    <section
+      id="contact-me"
+      class="flex justify-center items-center px-4 py-8 md:px-6 md:py-9 lg:p-12"
+    >
+      <div
+        class="flex flex-col items-center text-center gap-4 w-full bg-primary-btn text-primary-text px-4 py-6 rounded-lg md:flex-row md:justify-around md:text-left md:gap-6 md:w-[90%] md:p-6 lg:w-4/5"
+      >
+        <div>
+          <h2
+            class="mt-0 mb-2 text-[22px] font-bold md:mt-4 md:mb-4 md:text-2xl"
+          >
+            Call to actions! It's time!
+          </h2>
+          <p class="mb-0 text-[15px] md:mb-4 md:text-base">
             Sign up for our product by clicking that button right over there!
           </p>
         </div>
-        <button class="cta-btn">Sign up</button>
+        <button
+          class="rounded-[0.5em] bg-primary-btn text-primary-text border-2 border-primary-text min-w-[120px] px-6 py-2.5 cursor-pointer transition-[background-color,transform] duration-250 ease-in-out hover:bg-hover-btn hover:scale-105 md:w-[100px] md:min-w-0 md:h-[35px] md:px-4 md:py-2 md:shrink-0 md:flex md:items-center md:justify-center"
+        >
+          Sign up
+        </button>
       </div>
     </section>
 
-    <footer>
-      <p>Copyright &copy; ITTHI K. 2022</p>
+    <footer class="bg-dark-bg text-white px-4 py-6 text-sm md:p-9 md:text-base">
+      <p class="m-0 text-center">Copyright &copy; ITTHI K. 2022</p>
     </footer>
   </body>
 </html>

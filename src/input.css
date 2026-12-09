@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Roboto", sans-serif;
+
+  --color-dark-bg: #1f2937;
+  --color-gray-bg: #e5e7eb;
+  --color-primary-btn: #3882f6;
+  --color-hover-btn: #0063ff;
+  --color-primary-text: #f9faf8;
+  --color-secondary-text: #e5e7eb;
+  --color-header-text: #1f2937;
+
+  --shadow-card:
+    rgba(0, 0, 0, 0.09) 0px 2px 1px,
+    rgba(0, 0, 0, 0.09) 0px 4px 2px,
+    rgba(0, 0, 0, 0.09) 0px 8px 4px,
+    rgba(0, 0, 0, 0.09) 0px 16px 8px,
+    rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
